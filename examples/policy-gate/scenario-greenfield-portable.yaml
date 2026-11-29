@@ -39,7 +39,7 @@ realize:
           import { putRecord } from "./atproto.ts";
           import type { Agent } from "./atproto.ts";
 
-          export const ON_NETWORK_EVENT = "com.publicdomainrelay.temp.compute.events.vm.onNetwork";
+          export const ON_NETWORK_EVENT = "computer.socialweb.compute.events.vm.onNetwork";
 
           export interface HostApp {
             post(path: string, handler: (request: Request) => Promise<Response>): void;

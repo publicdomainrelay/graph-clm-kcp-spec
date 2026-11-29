@@ -71,7 +71,7 @@ vocabulary:
     - tunnel-subscriber
   events:
     network-report:
-    - com.publicdomainrelay.temp.compute.events.vm.onNetwork
+    - computer.socialweb.compute.events.vm.onNetwork
     - COMPUTE_EVENTS_VM_ONNETWORK_NSID
     - COMPUTE_EVENTS_VM_REGISTER_IDENTITY_NSID
     - registerIdentity

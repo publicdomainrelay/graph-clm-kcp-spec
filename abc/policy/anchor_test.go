@@ -24,7 +24,7 @@ func emissionAt(line int) policy.Violation {
 		Location:    &policy.Location{File: "lib/market-bidder-compute/mod.ts", Line: line},
 		Details: map[string]any{"effect": map[string]any{
 			"kind":  "event.emit",
-			"attrs": map[string]any{"type": "com.publicdomainrelay.temp.compute.events.vm.onNetwork"},
+			"attrs": map[string]any{"type": "computer.socialweb.compute.events.vm.onNetwork"},
 		}},
 	}
 }
@@ -37,7 +37,7 @@ func TestAnAnchorNamesTheDeclarationAndNotTheLine(t *testing.T) {
 	if before.Location.Declaration != "createVmBidderCallbacks" {
 		t.Fatalf("declaration = %q, want the enclosing function", before.Location.Declaration)
 	}
-	if before.Location.Kind != "event.emit" || before.Location.Attrs != "type=com.publicdomainrelay.temp.compute.events.vm.onNetwork" {
+	if before.Location.Kind != "event.emit" || before.Location.Attrs != "type=computer.socialweb.compute.events.vm.onNetwork" {
 		t.Fatalf("effect site = %q %q, want the effect's kind and attributes", before.Location.Kind, before.Location.Attrs)
 	}
 	if policy.Key(before) != policy.Key(after) {

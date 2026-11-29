@@ -74,14 +74,14 @@ roles:
     targets:
       routes: ["/v1/on-network"]
       hosts: ["*.bidder.local"]
-      nsids: ["com.publicdomainrelay.temp.market.*"]
+      nsids: ["computer.socialweb.market.*"]
       symbols: ["vm.onNetwork", "registerIdentity"]
   guest:
     globs: ["lib/common/cloud-init-common/**"]
     declared: true
     targets: {symbols: ["getNodeId"]}
 vocabulary:
-  events:   {network-report: [com.publicdomainrelay.temp.compute.events.vm.onNetwork]}
+  events:   {network-report: [computer.socialweb.compute.events.vm.onNetwork]}
   channels: {relay: [websocat, fedproxy, dumbpipe, "iroh connect"]}
   payloads: {network-info: [address, nodeId, ticket]}
   purposes: {network-discovery: [getNodeId, nodeId, ticket]}
